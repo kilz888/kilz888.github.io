@@ -1,4 +1,5 @@
 google.com, pub-7516693796341813, DIRECT, f08c47fec0942fa0
+
 smartclip.net, 15458, RESELLER
 pubmatic.com, 166078, RESELLER, 5d62403b186f2ace
 instreamatic.com, 118, RESELLER
@@ -2457,7 +2458,6 @@ lijit.com, 513831, RESELLER, fafdf38b16bf6b2b
 33across.com, 001Pg000019xAwzIAE, RESELLER, bbea06d9c4d2853c
 appsheep.com, 225239742b9b4299988a6ac86d11f752, RESELLER
 bidmachine.io, 200, RESELLER
-
 start.io, 150505487, RESELLER
 openx.com, 559798512, RESELLER, 6a698e2ec38604c6
 improvedigital.com, 2505, RESELLER
